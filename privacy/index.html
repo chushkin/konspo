@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Konspo Privacy Policy</title>
+<meta name="description" content="Your materials → summaries, flashcards and quizzes in a minute" />
+<link rel="icon" href="../icon.svg" type="image/svg+xml" />
+<style>
+:root { color-scheme: light dark; --p: #2F6BFF; --bg: #F6F7FB; --fg: #141824; --muted: #5b6475; --card: #fff; --line: #e3e7f0; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0E1220; --fg: #eef1f7; --muted: #9aa3b5; --card: #161b2c; --line: #263048; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 20px 18px 60px; }
+.bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 8px; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 20px; color: var(--fg); text-decoration: none; }
+.brand img { width: 36px; height: 36px; border-radius: 9px; }
+.switch button { border: 1px solid var(--line); background: var(--card); color: var(--fg); border-radius: 999px; padding: 4px 12px; font: inherit; font-size: 14px; cursor: pointer; }
+.switch button[aria-pressed="true"] { background: var(--p); border-color: var(--p); color: #fff; }
+nav.top { display: flex; gap: 14px; flex-wrap: wrap; font-size: 15px; margin: 8px 0 18px; }
+nav.top a { color: var(--muted); text-decoration: none; }
+nav.top a[aria-current] { color: var(--p); font-weight: 600; }
+h1 { font-size: 28px; line-height: 1.25; margin: 8px 0; }
+h2 { font-size: 19px; margin: 28px 0 6px; }
+a { color: var(--p); }
+.muted { color: var(--muted); }
+.lead { font-size: 19px; color: var(--muted); }
+.tldr { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 18px; margin: 16px 0; }
+.tldr ul { margin: 6px 0 0; padding-left: 20px; }
+.draft { background: #fff1dc; color: #7a4a00; border-radius: 10px; padding: 8px 12px; font-weight: 600; }
+section.lang + section.lang { border-top: 1px solid var(--line); margin-top: 40px; padding-top: 20px; }
+.js section.lang { display: none; }
+.js section.lang.on { display: block; border: 0; margin: 0; padding: 0; }
+footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+<div class="bar">
+<a class="brand" href="../"><img src="../icon.svg" alt="" />Konspo</a>
+<div class="switch" role="group" aria-label="Language"><button type="button" data-set="ru">Русский</button><button type="button" data-set="en">English</button><button type="button" data-set="pt">Português</button></div>
+</div>
+<section class="lang" lang="ru" data-l="ru">
+<nav class="top"><a href="../#ru">Главная</a><a href="../privacy/#ru" aria-current="page">Конфиденциальность</a><a href="../terms/#ru">Условия</a><a href="../support/#ru">Поддержка</a></nav>
+
+<h1>Политика конфиденциальности Konspo</h1>
+<p class="muted">Действует с 28 ноября 2026 г.</p>
+
+<div class="tldr"><b>Коротко</b><ul>
+<li>Курсы, материалы, конспекты, карточки и прогресс хранятся на твоём устройстве.</li>
+<li>Облачный ИИ включается только с твоего согласия. Тогда текст или фото материала отправляется на обработку, а наш сервер его не сохраняет.</li>
+<li>Нет рекламы, трекинга и сторонней аналитики. Мы не продаём данные.</li>
+<li>Удалить всё: «Профиль → Настройки → Очистить все данные».</li>
+</ul></div>
+<h2>1. Кто мы</h2>
+<p>Приложение Konspo разрабатывает Eugene Chushkin («мы»). Мы отвечаем за обработку данных, описанную здесь. Вопросы о данных: <a href="mailto:eugene.chushkin@gmail.com">eugene.chushkin@gmail.com</a>.</p>
+<h2>2. Что хранится только на устройстве</h2>
+<p>Курсы, материалы (файлы, фото, текст, записи лекций), конспекты, карточки, тесты, прогресс, серия и настройки. Эти данные не покидают устройство, кроме случаев из разделов 3–5. Резервную копию ты делаешь сам: «Настройки → Экспорт резервной копии».</p>
+<h2>3. Облачный ИИ — только по согласию</h2>
+<p>При первом использовании приложение спрашивает согласие; изменить решение можно в «Настройки → Облачный ИИ». Если облачный ИИ включён, по защищённому соединению (HTTPS) на наш сервер отправляются: текст материала или тема, фото и страницы-сканы для распознавания, сообщения ИИ-тьютору, твои ответы для проверки и выбранный язык. Сервер передаёт их провайдерам моделей и возвращает результат:</p>
+<ul>
+<li><b>DeepSeek</b> (Hangzhou DeepSeek Artificial Intelligence, Китай) — обработка текста;</li>
+<li><b>OpenRouter</b> (OpenRouter, Inc., США) — распознавание фото и сканов; OpenRouter передаёт запрос провайдеру выбранной модели.</li>
+</ul>
+<p>Наш сервер не сохраняет содержимое запросов и ответов: оно существует только в памяти на время обработки. Провайдеры обрабатывают данные по своим условиям и могут временно хранить запросы, например для защиты от злоупотреблений. Мы не используем твои материалы для обучения моделей. Не отправляй в облачный ИИ персональные данные других людей и сведения, которые не хочешь передавать.</p>
+<p>Без согласия приложение работает офлайн, встроенным упрощённым движком.</p>
+<h2>4. Что хранит наш сервер</h2>
+<p>Сервер размещён у Alibaba Cloud в Сингапуре. При первом обращении к облачному ИИ приложение получает случайный анонимный идентификатор устройства. Он не связан с твоим именем, почтой, номером телефона или рекламным идентификатором. Мы храним:</p>
+<ul>
+<li>идентификатор устройства и хеш токена доступа — для работы облачного ИИ; удаляются через «Очистить все данные» или по запросу;</li>
+<li>дневные счётчики использования ИИ (сколько обработок, сообщений и т. п.) — для лимитов бесплатного тарифа, 40 дней;</li>
+<li>общий учёт расходов на модели, без привязки к устройству;</li>
+<li>отзывы, которые ты отправляешь сам кнопками «Сообщить о проблеме» и «Пожаловаться на ответ ИИ»: текст, ответ ИИ (для жалобы), экран, версия приложения, модель устройства, версия системы и язык — 180 дней;</li>
+<li>технические журналы (адрес запроса, код ответа, время обработки) — без содержимого и без IP-адреса.</li>
+</ul>
+<p>IP-адрес используется в памяти для защиты от злоупотреблений; при регистрации устройства хранится его усечённый хеш не дольше суток.</p>
+<h2>5. Речь, озвучка, уведомления</h2>
+<p>Распознавание речи выполняет система: на iPhone и iPad — Apple (аудио может обрабатываться на серверах Apple по политике Apple), на Android — служба распознавания речи устройства (обычно Google). Озвучка — синтезатор речи устройства. Записи лекций хранятся только на устройстве. Напоминания — локальные уведомления, без серверов push.</p>
+<h2>6. Чего мы не делаем</h2>
+<p>Не показываем рекламу, не используем рекламные идентификаторы, не отслеживаем тебя в других приложениях и на сайтах, не подключаем сторонние SDK аналитики, не продаём данные и не передаём их для маркетинга.</p>
+<h2>7. Основания обработки (GDPR)</h2>
+<p>Выполнение функций, которые ты запросил, — договор (ст. 6(1)(b) GDPR); облачный ИИ — по твоему согласию (ст. 6(1)(a)), его можно отозвать в любой момент в Настройках. Защита от злоупотреблений и лимиты — законный интерес (ст. 6(1)(f)). Отзывы — твоё согласие при отправке.</p>
+<h2>8. Передача за пределы ЕС</h2>
+<p>Сервер находится в Сингапуре, DeepSeek — в Китае, OpenRouter — в США. Данные передаются туда только при включённом облачном ИИ и только для выполнения твоего запроса. Не хочешь передачи — выключи облачный ИИ, приложение продолжит работать офлайн.</p>
+<h2>9. Твои права</h2>
+<p>Ты можешь запросить доступ к данным, исправление, удаление, ограничение обработки, перенос, возразить против обработки и отозвать согласие, а также подать жалобу в надзорный орган (в Португалии — CNPD, cnpd.pt). Большинство данных — на твоём устройстве, ими управляешь ты: экспорт и удаление в Настройках. «Очистить все данные» удаляет данные на устройстве и запись устройства на сервере вместе со счётчиками и отзывами. По остальным вопросам пиши на <a href="mailto:eugene.chushkin@gmail.com">eugene.chushkin@gmail.com</a>.</p>
+<h2>10. Дети</h2>
+<p>Приложение не предназначено для детей младше 13 лет. Если тебе меньше 14, включай облачный ИИ вместе с родителями — приложение об этом напоминает. Если ты считаешь, что ребёнок передал нам данные, напиши нам, и мы их удалим.</p>
+<h2>11. Безопасность</h2>
+<p>Соединение с сервером защищено HTTPS, доступ к серверу ограничен, на сервере хранятся только хеши токенов.</p>
+<h2>12. Изменения</h2>
+<p>Об изменениях политики сообщим на этой странице и в приложении; дата редакции указана вверху.</p>
+</section>
+<section class="lang" lang="en" data-l="en">
+<nav class="top"><a href="../#en">Home</a><a href="../privacy/#en" aria-current="page">Privacy</a><a href="../terms/#en">Terms</a><a href="../support/#en">Support</a></nav>
+
+<h1>Konspo Privacy Policy</h1>
+<p class="muted">Effective 28 November 2026</p>
+
+<div class="tldr"><b>In short</b><ul>
+<li>Your courses, materials, summaries, flashcards and progress are stored on your device.</li>
+<li>Cloud AI is used only with your consent. Then the text or photo of a material is sent for processing, and our server does not keep it.</li>
+<li>No ads, no tracking, no third-party analytics. We do not sell data.</li>
+<li>To delete everything: Profile → Settings → Clear all data.</li>
+</ul></div>
+<h2>1. Who we are</h2>
+<p>Konspo is developed by Eugene Chushkin (“we”). We are responsible for the processing described here. Data questions: <a href="mailto:eugene.chushkin@gmail.com">eugene.chushkin@gmail.com</a>.</p>
+<h2>2. What stays on your device</h2>
+<p>Courses, materials (files, photos, text, lecture recordings), summaries, flashcards, quizzes, progress, streak and settings. This data does not leave your device except as described in sections 3–5. You make backups yourself: Settings → Export backup.</p>
+<h2>3. Cloud AI — only with consent</h2>
+<p>On first use the app asks for your consent; you can change it in Settings → Cloud AI. When cloud AI is on, the following is sent over an encrypted connection (HTTPS) to our server: the material text or topic, photos and scanned pages for recognition, messages to the AI tutor, your answers for grading, and the chosen language. The server passes them to model providers and returns the result:</p>
+<ul>
+<li><b>DeepSeek</b> (Hangzhou DeepSeek Artificial Intelligence, China) — text processing;</li>
+<li><b>OpenRouter</b> (OpenRouter, Inc., USA) — photo and scan recognition; OpenRouter forwards the request to the provider of the selected model.</li>
+</ul>
+<p>Our server does not store the content of requests or responses: it exists only in memory while being processed. Providers process data under their own terms and may keep requests temporarily, for example to prevent abuse. We do not use your materials to train models. Do not send other people’s personal data or anything you do not want to share to cloud AI.</p>
+<p>Without consent the app works offline with a simpler built-in engine.</p>
+<h2>4. What our server stores</h2>
+<p>The server is hosted by Alibaba Cloud in Singapore. On first use of cloud AI the app receives a random anonymous device identifier. It is not linked to your name, email, phone number or advertising ID. We store:</p>
+<ul>
+<li>the device identifier and a hash of the access token — to provide cloud AI; deleted through “Clear all data” or on request;</li>
+<li>daily AI usage counters (number of processings, messages, etc.) — for free-plan limits, 40 days;</li>
+<li>aggregate model cost accounting, not linked to devices;</li>
+<li>feedback you send yourself with “Report a problem” and “Report an AI answer”: the text, the AI answer (for a report), the screen, app version, device model, OS version and language — 180 days;</li>
+<li>technical logs (request path, response code, processing time) — without content and without IP addresses.</li>
+</ul>
+<p>IP addresses are used in memory to prevent abuse; when a device registers, a truncated hash of the IP is kept for no longer than a day.</p>
+<h2>5. Speech, read-aloud, notifications</h2>
+<p>Speech recognition is done by the system: on iPhone and iPad by Apple (audio may be processed on Apple’s servers under Apple’s privacy policy), on Android by the device’s speech service (usually Google). Read-aloud uses the device’s speech synthesizer. Lecture recordings stay on the device. Reminders are local notifications, no push servers.</p>
+<h2>6. What we don’t do</h2>
+<p>We do not show ads, use advertising identifiers, track you across other apps or websites, include third-party analytics SDKs, sell data or share it for marketing.</p>
+<h2>7. Legal bases (GDPR)</h2>
+<p>Providing the features you request — contract (Art. 6(1)(b) GDPR); cloud AI — your consent (Art. 6(1)(a)), which you can withdraw at any time in Settings. Abuse prevention and limits — legitimate interest (Art. 6(1)(f)). Feedback — your consent when you send it.</p>
+<h2>8. Transfers outside the EU</h2>
+<p>The server is in Singapore, DeepSeek in China, OpenRouter in the USA. Data is transferred there only when cloud AI is on and only to fulfil your request. If you do not want this, turn cloud AI off — the app keeps working offline.</p>
+<h2>9. Your rights</h2>
+<p>You can request access, rectification, erasure, restriction, portability, object to processing and withdraw consent, and you can complain to a supervisory authority (in Portugal — CNPD, cnpd.pt). Most data is on your device and under your control: export and deletion are in Settings. “Clear all data” deletes data on the device and the device record on the server together with counters and feedback. For anything else write to <a href="mailto:eugene.chushkin@gmail.com">eugene.chushkin@gmail.com</a>.</p>
+<h2>10. Children</h2>
+<p>The app is not intended for children under 13. If you are under 14, turn on cloud AI together with your parents — the app reminds you. If you believe a child has sent us data, contact us and we will delete it.</p>
+<h2>11. Security</h2>
+<p>The connection to the server is protected with HTTPS, server access is restricted, and only token hashes are stored.</p>
+<h2>12. Changes</h2>
+<p>We will announce changes on this page and in the app; the effective date is shown at the top.</p>
+</section>
+<section class="lang" lang="pt-PT" data-l="pt">
+<nav class="top"><a href="../#pt">Início</a><a href="../privacy/#pt" aria-current="page">Privacidade</a><a href="../terms/#pt">Termos</a><a href="../support/#pt">Suporte</a></nav>
+
+<h1>Política de Privacidade da Konspo</h1>
+<p class="muted">Em vigor desde 28 de novembro de 2026</p>
+
+<div class="tldr"><b>Em resumo</b><ul>
+<li>Os teus cursos, materiais, resumos, flashcards e progresso ficam guardados no teu dispositivo.</li>
+<li>A IA na nuvem só é usada com o teu consentimento. Nesse caso, o texto ou a fotografia do material é enviado para processamento e o nosso servidor não o guarda.</li>
+<li>Sem publicidade, sem rastreamento, sem análises de terceiros. Não vendemos dados.</li>
+<li>Para apagar tudo: Perfil → Definições → Apagar todos os dados.</li>
+</ul></div>
+<h2>1. Quem somos</h2>
+<p>A app Konspo é desenvolvida por Eugene Chushkin («nós»). Somos responsáveis pelo tratamento descrito aqui. Questões sobre dados: <a href="mailto:eugene.chushkin@gmail.com">eugene.chushkin@gmail.com</a>.</p>
+<h2>2. O que fica só no dispositivo</h2>
+<p>Cursos, materiais (ficheiros, fotografias, texto, gravações de aulas), resumos, flashcards, testes, progresso, sequência e definições. Estes dados não saem do dispositivo, exceto nos casos das secções 3–5. As cópias de segurança são feitas por ti: Definições → Exportar cópia de segurança.</p>
+<h2>3. IA na nuvem — só com consentimento</h2>
+<p>Na primeira utilização a app pede o teu consentimento; podes alterá-lo em Definições → IA na nuvem. Com a IA na nuvem ativa, são enviados por ligação cifrada (HTTPS) para o nosso servidor: o texto do material ou o tema, fotografias e páginas digitalizadas para reconhecimento, mensagens ao tutor de IA, as tuas respostas para avaliação e o idioma escolhido. O servidor encaminha-os para os fornecedores de modelos e devolve o resultado:</p>
+<ul>
+<li><b>DeepSeek</b> (Hangzhou DeepSeek Artificial Intelligence, China) — processamento de texto;</li>
+<li><b>OpenRouter</b> (OpenRouter, Inc., EUA) — reconhecimento de fotografias e digitalizações; o OpenRouter encaminha o pedido para o fornecedor do modelo escolhido.</li>
+</ul>
+<p>O nosso servidor não guarda o conteúdo dos pedidos nem das respostas: só existe em memória durante o processamento. Os fornecedores tratam os dados segundo os seus próprios termos e podem guardar pedidos temporariamente, por exemplo para prevenir abusos. Não usamos os teus materiais para treinar modelos. Não envies para a IA na nuvem dados pessoais de outras pessoas nem nada que não queiras partilhar.</p>
+<p>Sem consentimento, a app funciona offline com um motor integrado mais simples.</p>
+<h2>4. O que o nosso servidor guarda</h2>
+<p>O servidor está alojado na Alibaba Cloud, em Singapura. Na primeira utilização da IA na nuvem, a app recebe um identificador de dispositivo anónimo e aleatório. Não está ligado ao teu nome, email, número de telefone nem ao identificador de publicidade. Guardamos:</p>
+<ul>
+<li>o identificador do dispositivo e um hash do token de acesso — para disponibilizar a IA na nuvem; apagados com «Apagar todos os dados» ou a pedido;</li>
+<li>contadores diários de utilização da IA (número de processamentos, mensagens, etc.) — para os limites do plano gratuito, 40 dias;</li>
+<li>contabilização agregada de custos dos modelos, sem ligação a dispositivos;</li>
+<li>comentários que envias tu mesmo com «Reportar um problema» e «Denunciar uma resposta da IA»: o texto, a resposta da IA (na denúncia), o ecrã, a versão da app, o modelo do dispositivo, a versão do sistema e o idioma — 180 dias;</li>
+<li>registos técnicos (endereço do pedido, código de resposta, tempo de processamento) — sem conteúdo e sem endereço IP.</li>
+</ul>
+<p>O endereço IP é usado em memória para prevenir abusos; no registo do dispositivo guarda-se um hash truncado do IP durante, no máximo, um dia.</p>
+<h2>5. Voz, leitura em voz alta, notificações</h2>
+<p>O reconhecimento de voz é feito pelo sistema: no iPhone e iPad pela Apple (o áudio pode ser processado nos servidores da Apple, segundo a política da Apple), no Android pelo serviço de voz do dispositivo (normalmente Google). A leitura em voz alta usa o sintetizador do dispositivo. As gravações de aulas ficam no dispositivo. Os lembretes são notificações locais, sem servidores push.</p>
+<h2>6. O que não fazemos</h2>
+<p>Não mostramos publicidade, não usamos identificadores de publicidade, não te rastreamos noutras apps ou sites, não incluímos SDKs de análise de terceiros, não vendemos dados nem os partilhamos para marketing.</p>
+<h2>7. Fundamentos jurídicos (RGPD)</h2>
+<p>Prestação das funções que pedes — contrato (art. 6.º, n.º 1, al. b) do RGPD); IA na nuvem — o teu consentimento (al. a), que podes retirar a qualquer momento nas Definições. Prevenção de abusos e limites — interesse legítimo (al. f). Comentários — o teu consentimento ao enviá-los.</p>
+<h2>8. Transferências para fora da UE</h2>
+<p>O servidor está em Singapura, a DeepSeek na China e o OpenRouter nos EUA. Os dados só são transferidos para lá com a IA na nuvem ativa e apenas para cumprir o teu pedido. Se não quiseres, desativa a IA na nuvem — a app continua a funcionar offline.</p>
+<h2>9. Os teus direitos</h2>
+<p>Podes pedir acesso, retificação, apagamento, limitação, portabilidade, opor-te ao tratamento e retirar o consentimento, bem como apresentar queixa à autoridade de controlo (em Portugal — CNPD, cnpd.pt). A maioria dos dados está no teu dispositivo e é gerida por ti: exportação e apagamento nas Definições. «Apagar todos os dados» apaga os dados do dispositivo e o registo do dispositivo no servidor, juntamente com contadores e comentários. Para outras questões escreve para <a href="mailto:eugene.chushkin@gmail.com">eugene.chushkin@gmail.com</a>.</p>
+<h2>10. Crianças</h2>
+<p>A app não se destina a crianças com menos de 13 anos. Se tens menos de 14, ativa a IA na nuvem com os teus pais — a app lembra-te disso. Se achares que uma criança nos enviou dados, contacta-nos e apagá-los-emos.</p>
+<h2>11. Segurança</h2>
+<p>A ligação ao servidor é protegida por HTTPS, o acesso ao servidor é restrito e só são guardados hashes dos tokens.</p>
+<h2>12. Alterações</h2>
+<p>Anunciaremos alterações nesta página e na app; a data de entrada em vigor está no topo.</p>
+</section>
+<footer>© 2026 Konspo · Eugene Chushkin · <a href="mailto:eugene.chushkin@gmail.com">eugene.chushkin@gmail.com</a></footer>
+</main>
+<script>
+(function () {
+  var langs = ["ru","en","pt"];
+  document.documentElement.classList.add('js');
+  function pick() {
+    var h = location.hash.slice(1);
+    if (langs.indexOf(h) >= 0) return h;
+    var n = (navigator.languages || [navigator.language || 'en']).map(function (x) { return String(x).slice(0, 2).toLowerCase(); });
+    for (var i = 0; i < n.length; i++) if (langs.indexOf(n[i]) >= 0) return n[i];
+    return 'en';
+  }
+  function show(l) {
+    document.querySelectorAll('section.lang').forEach(function (s) { s.classList.toggle('on', s.getAttribute('data-l') === l); });
+    document.querySelectorAll('[data-set]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-set') === l)); });
+    document.documentElement.lang = l === 'pt' ? 'pt-PT' : l;
+  }
+  document.querySelectorAll('[data-set]').forEach(function (b) {
+    b.addEventListener('click', function () { var l = b.getAttribute('data-set'); history.replaceState(null, '', '#' + l); show(l); });
+  });
+  window.addEventListener('hashchange', function () { show(pick()); });
+  show(pick());
+})();
+</script>
+</body>
+</html>

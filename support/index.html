@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Konspo Support</title>
+<meta name="description" content="Your materials → summaries, flashcards and quizzes in a minute" />
+<link rel="icon" href="../icon.svg" type="image/svg+xml" />
+<style>
+:root { color-scheme: light dark; --p: #2F6BFF; --bg: #F6F7FB; --fg: #141824; --muted: #5b6475; --card: #fff; --line: #e3e7f0; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0E1220; --fg: #eef1f7; --muted: #9aa3b5; --card: #161b2c; --line: #263048; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 20px 18px 60px; }
+.bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 8px; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 20px; color: var(--fg); text-decoration: none; }
+.brand img { width: 36px; height: 36px; border-radius: 9px; }
+.switch button { border: 1px solid var(--line); background: var(--card); color: var(--fg); border-radius: 999px; padding: 4px 12px; font: inherit; font-size: 14px; cursor: pointer; }
+.switch button[aria-pressed="true"] { background: var(--p); border-color: var(--p); color: #fff; }
+nav.top { display: flex; gap: 14px; flex-wrap: wrap; font-size: 15px; margin: 8px 0 18px; }
+nav.top a { color: var(--muted); text-decoration: none; }
+nav.top a[aria-current] { color: var(--p); font-weight: 600; }
+h1 { font-size: 28px; line-height: 1.25; margin: 8px 0; }
+h2 { font-size: 19px; margin: 28px 0 6px; }
+a { color: var(--p); }
+.muted { color: var(--muted); }
+.lead { font-size: 19px; color: var(--muted); }
+.tldr { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 18px; margin: 16px 0; }
+.tldr ul { margin: 6px 0 0; padding-left: 20px; }
+.draft { background: #fff1dc; color: #7a4a00; border-radius: 10px; padding: 8px 12px; font-weight: 600; }
+section.lang + section.lang { border-top: 1px solid var(--line); margin-top: 40px; padding-top: 20px; }
+.js section.lang { display: none; }
+.js section.lang.on { display: block; border: 0; margin: 0; padding: 0; }
+footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+<div class="bar">
+<a class="brand" href="../"><img src="../icon.svg" alt="" />Konspo</a>
+<div class="switch" role="group" aria-label="Language"><button type="button" data-set="ru">Русский</button><button type="button" data-set="en">English</button><button type="button" data-set="pt">Português</button></div>
+</div>
+<section class="lang" lang="ru" data-l="ru">
+<nav class="top"><a href="../#ru">Главная</a><a href="../privacy/#ru">Конфиденциальность</a><a href="../terms/#ru">Условия</a><a href="../support/#ru" aria-current="page">Поддержка</a></nav>
+
+<h1>Поддержка Konspo</h1>
+<p class="muted">Действует с 28 ноября 2026 г.</p>
+
+<p>Напиши нам: <a href="mailto:eugene.chushkin@gmail.com">eugene.chushkin@gmail.com</a>. Или прямо в приложении: «Профиль → Настройки → Сообщить о проблеме» — к сообщению приложится версия приложения и модель устройства.</p>
+<h2>Не работает микрофон или распознавание речи</h2>
+<p><b>iPhone / iPad:</b> «Настройки → Приложения → Konspo» — включи «Микрофон» и «Распознавание речи». <b>Android:</b> «Настройки → Приложения → Konspo → Разрешения → Микрофон». На экране записи в приложении есть кнопка «Открыть настройки».</p>
+<h2>Как удалить данные</h2>
+<p>«Профиль → Настройки → Очистить все данные». Удаляются материалы и прогресс на устройстве и анонимная запись устройства на сервере (счётчики и отзывы). Аккаунтов в приложении пока нет; удаление приложения тоже удаляет все данные на устройстве.</p>
+<h2>Как перенести данные на другое устройство</h2>
+<p>«Настройки → Экспорт резервной копии», затем на новом устройстве — «Импорт резервной копии».</p>
+<h2>Облачный ИИ</h2>
+<p>Включить или выключить: «Настройки → Облачный ИИ». Без него всё работает офлайн, но конспекты проще, а фото не распознаются автоматически.</p>
+<h2>Неверный ответ ИИ</h2>
+<p>Нажми «Пожаловаться» рядом с ответом — ответ приложится к жалобе, мы разберём её.</p>
+</section>
+<section class="lang" lang="en" data-l="en">
+<nav class="top"><a href="../#en">Home</a><a href="../privacy/#en">Privacy</a><a href="../terms/#en">Terms</a><a href="../support/#en" aria-current="page">Support</a></nav>
+
+<h1>Konspo Support</h1>
+<p class="muted">Effective 28 November 2026</p>
+
+<p>Write to us: <a href="mailto:eugene.chushkin@gmail.com">eugene.chushkin@gmail.com</a>. Or right in the app: Profile → Settings → Report a problem — the app version and device model are attached.</p>
+<h2>Microphone or speech recognition doesn’t work</h2>
+<p><b>iPhone / iPad:</b> Settings → Apps → Konspo — turn on Microphone and Speech Recognition. <b>Android:</b> Settings → Apps → Konspo → Permissions → Microphone. The recording screen in the app has an “Open settings” button.</p>
+<h2>How to delete data</h2>
+<p>Profile → Settings → Clear all data. This deletes materials and progress on the device and the anonymous device record on the server (counters and feedback). There are no accounts in the app yet; uninstalling the app also deletes all data on the device.</p>
+<h2>Moving to another device</h2>
+<p>Settings → Export backup, then on the new device — Import backup.</p>
+<h2>Cloud AI</h2>
+<p>Turn it on or off in Settings → Cloud AI. Without it everything works offline, but summaries are simpler and photos are not recognized automatically.</p>
+<h2>Wrong AI answer</h2>
+<p>Tap “Report” next to the answer — the answer is attached to the report and we will review it.</p>
+</section>
+<section class="lang" lang="pt-PT" data-l="pt">
+<nav class="top"><a href="../#pt">Início</a><a href="../privacy/#pt">Privacidade</a><a href="../terms/#pt">Termos</a><a href="../support/#pt" aria-current="page">Suporte</a></nav>
+
+<h1>Suporte da Konspo</h1>
+<p class="muted">Em vigor desde 28 de novembro de 2026</p>
+
+<p>Escreve-nos: <a href="mailto:eugene.chushkin@gmail.com">eugene.chushkin@gmail.com</a>. Ou diretamente na app: Perfil → Definições → Reportar um problema — a versão da app e o modelo do dispositivo são anexados.</p>
+<h2>O microfone ou o reconhecimento de voz não funciona</h2>
+<p><b>iPhone / iPad:</b> Definições → Apps → Konspo — ativa Microfone e Reconhecimento de voz. <b>Android:</b> Definições → Aplicações → Konspo → Permissões → Microfone. No ecrã de gravação da app há o botão «Abrir definições».</p>
+<h2>Como apagar os dados</h2>
+<p>Perfil → Definições → Apagar todos os dados. São apagados os materiais e o progresso no dispositivo e o registo anónimo do dispositivo no servidor (contadores e comentários). Ainda não há contas na app; desinstalar a app também apaga todos os dados do dispositivo.</p>
+<h2>Passar para outro dispositivo</h2>
+<p>Definições → Exportar cópia de segurança e, no novo dispositivo, Importar cópia de segurança.</p>
+<h2>IA na nuvem</h2>
+<p>Ativar ou desativar: Definições → IA na nuvem. Sem ela tudo funciona offline, mas os resumos são mais simples e as fotografias não são reconhecidas automaticamente.</p>
+<h2>Resposta errada da IA</h2>
+<p>Toca em «Denunciar» junto da resposta — a resposta é anexada e vamos analisá-la.</p>
+</section>
+<footer>© 2026 Konspo · Eugene Chushkin · <a href="mailto:eugene.chushkin@gmail.com">eugene.chushkin@gmail.com</a></footer>
+</main>
+<script>
+(function () {
+  var langs = ["ru","en","pt"];
+  document.documentElement.classList.add('js');
+  function pick() {
+    var h = location.hash.slice(1);
+    if (langs.indexOf(h) >= 0) return h;
+    var n = (navigator.languages || [navigator.language || 'en']).map(function (x) { return String(x).slice(0, 2).toLowerCase(); });
+    for (var i = 0; i < n.length; i++) if (langs.indexOf(n[i]) >= 0) return n[i];
+    return 'en';
+  }
+  function show(l) {
+    document.querySelectorAll('section.lang').forEach(function (s) { s.classList.toggle('on', s.getAttribute('data-l') === l); });
+    document.querySelectorAll('[data-set]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-set') === l)); });
+    document.documentElement.lang = l === 'pt' ? 'pt-PT' : l;
+  }
+  document.querySelectorAll('[data-set]').forEach(function (b) {
+    b.addEventListener('click', function () { var l = b.getAttribute('data-set'); history.replaceState(null, '', '#' + l); show(l); });
+  });
+  window.addEventListener('hashchange', function () { show(pick()); });
+  show(pick());
+})();
+</script>
+</body>
+</html>
